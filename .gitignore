@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.env
+*.ipynb_checkpoints
+
+# VSCode / IDE
+.vscode/
+.idea/
+
+# Databricks
+*.dbc
+.dbcArchive/
+.databricks/
+*/.databricks/
+*/_checkpoint/
+*/_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
